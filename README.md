@@ -15,7 +15,7 @@ Open http://localhost:5173.
 The API base URL is read from `.env`:
 
 ```
-VITE_API_BASE_URL=http://localhost:5000
+VITE_API_BASE_URL=http://astgym.ap-southeast-2.elasticbeanstalk.com/
 ```
 
 Change that value if your backend runs somewhere else. Components never hardcode the URL.
