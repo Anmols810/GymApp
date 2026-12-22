@@ -1,0 +1,126 @@
+.form-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 640px) minmax(240px, 320px);
+  gap: 16px;
+  align-items: start;
+}
+
+.form-card,
+.form-aside {
+  padding: 24px;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 20px;
+}
+
+.form-card h2 {
+  margin-bottom: 6px;
+  letter-spacing: -0.03em;
+}
+
+.form-intro {
+  margin-bottom: 18px;
+  color: var(--muted);
+  line-height: 1.5;
+}
+
+.member-form,
+.form-grid {
+  display: grid;
+  gap: 14px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.field label {
+  font-size: 0.92rem;
+  font-weight: 650;
+}
+
+.req {
+  color: var(--accent);
+}
+
+.field input,
+.field select,
+.select-wrap select {
+  width: 100%;
+  min-height: 46px;
+  padding: 0 14px;
+  color: var(--text);
+  background: #161616;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+
+.field input::placeholder {
+  color: #71717a;
+}
+
+.field input:focus,
+.field select:focus {
+  border-color: var(--accent);
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(163, 230, 53, 0.15);
+}
+
+.input-error {
+  border-color: var(--error) !important;
+}
+
+.field-error {
+  color: #fca5a5;
+  font-size: 0.82rem;
+}
+
+.select-wrap {
+  position: relative;
+}
+
+.select-wrap select {
+  appearance: none;
+  padding-right: 40px;
+}
+
+.select-wrap svg {
+  position: absolute;
+  top: 50%;
+  right: 14px;
+  color: var(--muted);
+  pointer-events: none;
+  transform: translateY(-50%);
+}
+
+.form-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 4px;
+}
+
+.form-actions .btn-primary {
+  flex: 1;
+}
+
+.form-aside h2 {
+  margin-bottom: 12px;
+  font-size: 1.05rem;
+}
+
+.form-aside ul {
+  display: grid;
+  gap: 10px;
+  margin: 0;
+  padding-left: 18px;
+  color: var(--muted);
+  line-height: 1.45;
+}
+
+@media (max-width: 860px) {
+  .form-layout {
+    grid-template-columns: 1fr;
+  }
+}
